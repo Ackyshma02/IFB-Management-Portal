@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OrgChart Example</title>
+    <script src="https://balkan.app/js/OrgChart.js"></script>
+    <script src="script.js" defer></script>
+    <style id="myStyles">
+        /* Partial styling for organizational chart */
+        [lcn='hr-team']>rect {
+            fill: #039BE5;
+        }
+
+        [lcn='sales-team']>rect {
+            fill: #039BE5;
+        }
+
+        [lcn='top-management']>rect {
+            fill: #afb7d8;
+        }
+
+        [lcn='top-management']>text,
+        .assistant>text {
+            fill: #000000;
+        }
+
+        [lcn='top-management'] circle,
+        [lcn='assistant'] {
+            fill: #aeaeae;
+        }
+
+        .assistant>rect {
+            fill: #c6d3e4;
+        }
+
+        .assistant [data-ctrl-n-menu-id]>circle {
+            fill: #aeaeae;
+        }
+
+        .it-team>rect {
+            fill: #c6d3e4;
+        }
+
+        .it-team>text {
+            fill: #039BE5;
+        }
+
+        .it-team>[data-ctrl-n-menu-id] line {
+            stroke: #e58b03;
+        }
+
+        .it-team>g>.ripple {
+            fill: #172323;
+        }
+
+        .hr-team>rect {
+            fill: #c6d3e4;
+        }
+
+        .hr-team>text {
+            fill: #ecaf00;
+        }
+
+        .hr-team>[data-ctrl-n-menu-id] line {
+            stroke: #ecaf00;
+        }
+
+        .hr-team>g>.ripple {
+            fill: #1b1911;
+        }
+
+        .sales-team>rect {
+            fill: #c6d3e4;
+        }
+
+        .sales-team>text {
+            fill: #F57C00;
+        }
+
+        .sales-team>[data-ctrl-n-menu-id] line {
+            stroke: #F57C00;
+        }
+
+        .sales-team>g>.ripple {
+            fill: #1a130d;
+        }
+        .ind-desg>rect {
+            fill: #c6d3e4;
+        }
+
+        .ind-desg>text {
+            fill: #F57C00;
+        }
+
+        .ind-desg>[data-ctrl-n-menu-id] line {
+            stroke: #F57C00;
+        }
+
+        .ind-desg>g>.ripple {
+            fill: #F57C00;
+        }
+        .supply-chain>rect {
+            fill: #c6d3e4;
+        }
+        
+
+        .supply-chain>text {
+            fill: #F57C00;
+        }
+
+        .supply-chain>[data-ctrl-n-menu-id] line {
+            stroke: #F57C00;
+        }
+
+        .supply-chain>g>.ripple {
+            fill: #000000;
+        }
+        .strategic-sourcing>rect {
+            fill: #c6d3e4;
+        }
+
+        .strategic-sourcing>text {
+            fill: #F57C00;
+        }
+
+        .strategic-sourcing>[data-ctrl-n-menu-id] line {
+            stroke: #F57C00;
+        }
+
+        .strategic-sourcing>g>.ripple {
+            fill: #F57C00;
+        }
+    </style>
+</head>
+<body>
+    <div id="tree"></div>
+    <!-- <script>
+        // Initialize your OrgChart here
+        const chart = new OrgChart(document.getElementById("tree"), {
+            // Add your OrgChart configuration here
+        });
+    </script> -->
+</body>
+</html>
