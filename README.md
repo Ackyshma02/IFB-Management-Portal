@@ -8,7 +8,6 @@ This project comprises two main components that work together to provide a compr
 
 ⚠️ **This project contains sensitive and confidential information belonging to IFB Industries Ltd.** The actual data, configurations, and specific company information have been kept confidential and could not be shared in this repository. Only the code structure and documentation framework are included here.
 
----
 
 ## Project Structure
 
@@ -46,7 +45,6 @@ The **IMS** folder contains a React-based web application that serves as a compr
 #### Purpose:
 The IMS module provides an organized portal for accessing company documentation, quality management procedures, system objectives, and compliance information. It serves as a centralized hub for management system documentation and company information.
 
----
 
 ### 2. OrgStruc Folder - Organizational Structure Visualization
 
@@ -82,7 +80,6 @@ The **OrgStruc** folder contains an interactive organizational chart visualizati
 #### Purpose:
 The OrgStruc module provides an interactive, visually appealing organizational chart that displays the company's hierarchical structure. It supports features like zooming, searching, and expanded node viewing for organizational navigation and understanding company structure.
 
----
 
 ## Key Features
 
@@ -101,7 +98,6 @@ The OrgStruc module provides an interactive, visually appealing organizational c
 ✅ Zoom and detail view options  
 ✅ Expandable/collapsible node structure  
 
----
 
 ## Integration
 
@@ -112,7 +108,6 @@ These two modules work together to create a complete management information syst
 
 Together, they form a comprehensive system for managing company information, structure, and documentation.
 
----
 
 ## Project Timeline
 
@@ -120,12 +115,10 @@ Together, they form a comprehensive system for managing company information, str
 - **End Date:** August 2024
 - **Duration:** Approximately 2 months
 
----
 
 ## Data Confidentiality Statement
 
 All actual data, employee information, company-specific configurations, and sensitive business information contained within this project have been marked as confidential. The repository contains only the technical implementation framework, code structure, and documentation format. Specific data values, real employee names, actual organizational details, and proprietary configurations have been withheld to protect IFB Industries Ltd.'s privacy and competitive interests.
 
----
 
 
